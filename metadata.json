@@ -1,0 +1,6 @@
+{
+  "name": "Weather",
+  "description": "A highly minimal, premium weather app with Material 3 Expressive custom styling and dynamic themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

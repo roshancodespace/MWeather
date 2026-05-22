@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean bold minimalist circle for sun offset slightly -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,42m-13,0a13,13 0,1 1,26 0a13,13 0,1 1,-26 0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+    
+    <!-- Clean bold cloud overlay centering the glyph -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,62c-4,0 -7.5,-3.5 -7.5,-7.5s3.5,-7.5 7.5,-7.5c0.5,0 1,0.1 1.5,0.2c1.8,-4 6,-7.2 11,-7.2c5.2,0 9.5,3.2 11.2,8c1,0.5 1.8,1.2 2.3,2.2c1,1.8 3,3.3 5.5,3.3c3,0 5.5,2.5 5.5,5.5s-2.5,5.5 -5.5,5.5H34"
+        android:strokeColor="#71D5DB"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+</vector>
